@@ -10,10 +10,15 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-the-decoders
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
-  #   - name:
-  #       given: Elysa
-  #       family: Eliopulos
-  #     orcid: 0009-0002-3281-8934
+     - name:
+         given: Elysa
+         family: Eliopulos
+       orcid: 0009-0002-3281-8934
+
+    - name:
+        given: Atika
+        family: Omerani
+      orcif: 0009-0002-9612-6697
   #     affiliations:
   #       - York University
   #     email: elysae@yorku.ca
